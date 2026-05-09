@@ -1,0 +1,3 @@
+# Evitar ejecución de PHP en la carpeta de uploads
+php_flag engine off
+Options -Indexes
